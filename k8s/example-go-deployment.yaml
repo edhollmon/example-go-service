@@ -1,0 +1,22 @@
+apiVersion: apps/v1
+kind: Deployment
+metadata:
+  labels:
+    app: example-go-deployment
+  name: example-go-deployment
+spec:
+  replicas: 3
+  selector:
+    matchLabels:
+      app: example-go-deployment
+  strategy: {}
+  template:
+    metadata:
+      labels:
+        app: example-go-deployment
+    spec:
+      containers:
+      - image: ehollmon/example-go-service:0.1
+        name: example-go-service
+        ports:
+        - containerPort: 8024

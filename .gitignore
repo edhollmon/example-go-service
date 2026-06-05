@@ -1,0 +1,11 @@
+# binary
+main
+example-go-service
+
+# Go
+*.exe
+*.test
+*.out
+
+# environment
+.env
